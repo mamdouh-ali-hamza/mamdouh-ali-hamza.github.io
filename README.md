@@ -1,6 +1,7 @@
 # My Portfolio Website
 
-## Visit my Portfolio Website: [Link](https://mamdouh-ali-hamza.github.io/)
+A personal portfolio showcasing my background, skills, and projects across Data Engineering, Data Analytics, and Business Intelligence.
 
-![Screenshot Mamdouh's Portfolio](https://github.com/mamdouh-ali-hamza/mamdouh-ali-hamza.github.io/assets/92183830/708a1408-496a-4462-a3dc-0d582592c1c0)
+## Visit my Portfolio
 
+[https://mamdouh-ali-hamza.github.io/](https://mamdouh-ali-hamza.github.io/)
